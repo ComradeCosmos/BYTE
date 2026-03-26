@@ -107,7 +107,7 @@ README.md
 
 ## Part of RedTeamX
 
-BYTE-DÆMON is the official mascot of **RedTeamX**, the cybersecurity club at Pandit Deendayal Energy University (PDEU), Gandhinagar.
+BYTE is the official mascot of **RedTeamX**, the cybersecurity club at Pandit Deendayal Energy University (PDEU), Gandhinagar.
 
 > *"ready. awaiting input."*
 
